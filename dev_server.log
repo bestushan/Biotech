@@ -1,0 +1,30 @@
+
+> app@1.0.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 787ms
+○ Compiling / ...
+ HEAD / 200 in 4.3s (compile: 4.0s, render: 326ms)
+ GET / 200 in 95ms (compile: 7ms, render: 88ms)
+ GET /dashboard 200 in 1228ms (compile: 1126ms, render: 102ms)
+ GET /candidate/MB-102 404 in 629ms (compile: 528ms, render: 101ms)
+ GET /research 200 in 1021ms (compile: 876ms, render: 145ms)
+ GET /careers 200 in 632ms (compile: 525ms, render: 108ms)
+Use the `defaultValue` or `value` props on <select> instead of setting `selected` on <option>.
+ GET /apply 200 in 610ms (compile: 513ms, render: 97ms)
+ GET / 200 in 390ms (compile: 98ms, render: 292ms)
+ GET /dashboard 200 in 386ms (compile: 127ms, render: 258ms)
+⨯ Error: Invalid src prop (https://lh3.googleusercontent.com/aida-public/AB6AXuCsk8KSyk1k3OXTkXebpFA0jIVWhSqxFwpT10xO9DVq5dRYAawwM5qUqd4Pa1CUrKqpx5J2J42M8zec9qlxNExcjVYMyI6_F_2PLlDW-aQu1HYIu4aP-4I3T0UjJD3joT2pMbzsBlATOJutsZYqQ0NBG1XPNhCw5_D2wq-OnWl01Ez0PiXBIyXod7eSSY-SUbFXuzSBa9thrZAdDcV6rkq_OpYdr6hCPwSUdbgE5AN1dgLd0N6W-Tw-htxh4OtOYaUcSSDYyp7LoGTe) on `next/image`, hostname "lh3.googleusercontent.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at ignore-listed frames {
+  digest: '2495469351@E231'
+}
+ GET /candidate/MB-102 500 in 2.1s (compile: 1771ms, render: 284ms)
+ GET /research 200 in 88ms (compile: 19ms, render: 70ms)
+ GET /careers 200 in 118ms (compile: 15ms, render: 103ms)
+ GET /apply 200 in 130ms (compile: 15ms, render: 114ms)

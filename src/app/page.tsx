@@ -9,6 +9,7 @@ import { Opportunity } from "@/components/sections/Opportunity";
 import { Pipeline } from "@/components/sections/Pipeline";
 import { Team } from "@/components/sections/Team";
 
+
 export default function LandingPage() {
   return (
     <main className="min-h-screen">

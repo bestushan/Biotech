@@ -43,7 +43,7 @@ export const Navbar = () => {
             </span>
           </div>
           <span className="text-xl font-display font-extrabold tracking-tight">
-            Manifold Bio
+            Moons Bio
           </span>
         </Link>
 

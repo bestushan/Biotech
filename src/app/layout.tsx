@@ -7,8 +7,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--fon
 const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: "--font-space-grotesk" });
 
 export const metadata: Metadata = {
-  title: "Manifold Bio | Tissue-Targeted Medicines",
-  description: "Manifold Bio has built the first high-throughput in vivo (HTV) discovery engine.",
+  title: "Moons Bio | Tissue-Targeted Medicines",
+  description: "Moons Bio has built the first high-throughput in vivo (HTV) discovery engine.",
 };
 
 export default function RootLayout({
